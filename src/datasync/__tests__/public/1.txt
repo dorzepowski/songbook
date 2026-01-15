@@ -1,0 +1,12 @@
+#t Cicha noc
+#k Kolędy
+#g G          D7
+#w Cicha noc, święta noc,
+#g G
+#w Pokój niesie ludziom wszem,
+#g C          G
+#w A u żłóbka Matka święta,
+#g C           G
+#w Czuwa sama, uśmiechnięta,
+#g C              D7
+#w Nad dzieciątka snem.

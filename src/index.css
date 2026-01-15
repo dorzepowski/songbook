@@ -1,0 +1,309 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    --accent: 221 83% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 221 83% 53%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --chord: 221 83% 53%;
+    --song-number-bg: 220 14% 96%;
+    --song-number-text: 222 47% 11%;
+    --category-bg: 220 14% 96%;
+    --category-text: 222 47% 11%;
+    --category-active-bg: 221 83% 53%;
+    --category-active-text: 0 0% 100%;
+    --refrain-border: 221 83% 53%;
+    --alphabet-active-bg: 221 83% 53%;
+    --alphabet-active-text: 0 0% 100%;
+    --search-bg: 220 14% 96%;
+    --filter-chip-bg: 221 83% 96%;
+    --filter-chip-text: 221 83% 40%;
+    --header-border: 220 13% 91%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 88%;
+
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 88%;
+
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 88%;
+
+    --primary: 207 90% 68%;
+    --primary-foreground: 0 0% 7%;
+
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 0 0% 88%;
+
+    --muted: 0 0% 18%;
+    --muted-foreground: 0 0% 69%;
+
+    --accent: 207 90% 68%;
+    --accent-foreground: 0 0% 7%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 88%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 207 90% 68%;
+
+    /* Custom tokens - dark */
+    --chord: 207 90% 68%;
+    --song-number-bg: 0 0% 18%;
+    --song-number-text: 0 0% 88%;
+    --category-bg: 0 0% 18%;
+    --category-text: 0 0% 88%;
+    --category-active-bg: 207 90% 68%;
+    --category-active-text: 0 0% 7%;
+    --refrain-border: 207 90% 68%;
+    --alphabet-active-bg: 207 90% 68%;
+    --alphabet-active-text: 0 0% 7%;
+    --search-bg: 0 0% 12%;
+    --filter-chip-bg: 207 40% 20%;
+    --filter-chip-text: 207 90% 75%;
+    --header-border: 0 0% 18%;
+
+    --sidebar-background: 0 0% 7%;
+    --sidebar-foreground: 0 0% 88%;
+    --sidebar-primary: 207 90% 68%;
+    --sidebar-primary-foreground: 0 0% 7%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 0 0% 88%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 207 90% 68%;
+  }
+
+  .high-contrast {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 51 100% 50%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 51 100% 50%;
+    --accent-foreground: 0 0% 0%;
+
+    --border: 0 0% 100%;
+    --input: 0 0% 20%;
+    --ring: 51 100% 50%;
+
+    /* Custom tokens - high contrast */
+    --chord: 51 100% 50%;
+    --song-number-bg: 0 0% 20%;
+    --song-number-text: 0 0% 100%;
+    --category-bg: 0 0% 100%;
+    --category-text: 0 0% 0%;
+    --category-active-bg: 51 100% 50%;
+    --category-active-text: 0 0% 0%;
+    --refrain-border: 0 0% 100%;
+    --alphabet-active-bg: 207 90% 68%;
+    --alphabet-active-text: 0 0% 0%;
+    --search-bg: 0 0% 15%;
+    --filter-chip-bg: 0 0% 20%;
+    --filter-chip-text: 0 0% 100%;
+    --header-border: 0 0% 100%;
+    
+    /* High contrast specific */
+    --hc-border-width: 2px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  /* Chord styling */
+  .chord {
+    @apply font-mono font-semibold;
+    color: hsl(var(--chord));
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* Song number badge */
+  .song-number {
+    @apply flex items-center justify-center rounded-lg font-semibold text-sm min-w-[3rem] h-10;
+    background: hsl(var(--song-number-bg));
+    color: hsl(var(--song-number-text));
+  }
+
+  /* Category chip */
+  .category-chip {
+    @apply px-3 py-1.5 rounded-full text-sm font-medium transition-colors;
+    background: hsl(var(--category-bg));
+    color: hsl(var(--category-text));
+  }
+
+  .category-chip.active {
+    background: hsl(var(--category-active-bg));
+    color: hsl(var(--category-active-text));
+  }
+
+  /* Filter chip */
+  .filter-chip {
+    @apply px-3 py-1.5 rounded-full text-sm font-medium flex items-center gap-1.5;
+    background: hsl(var(--filter-chip-bg));
+    color: hsl(var(--filter-chip-text));
+  }
+
+  /* Alphabet navigation */
+  .alphabet-item {
+    @apply w-8 h-8 flex items-center justify-center rounded-full text-sm font-medium transition-colors cursor-pointer;
+  }
+
+  .alphabet-item:hover {
+    background: hsl(var(--muted));
+  }
+
+  .alphabet-item.active {
+    background: hsl(var(--alphabet-active-bg));
+    color: hsl(var(--alphabet-active-text));
+  }
+
+  /* Refrain block styling */
+  .refrain-block {
+    @apply pl-4 border-l-4;
+    border-color: hsl(var(--refrain-border));
+  }
+
+  /* Search input */
+  .search-input {
+    @apply rounded-xl px-4 py-3;
+    background: hsl(var(--search-bg));
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full;
+    background: hsl(var(--muted-foreground) / 0.3);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.5);
+  }
+}
+
+/* Font size scaling */
+.font-scale-xsmall {
+  --lyrics-size: 0.75rem;
+  --lyrics-line-height: 1.4;
+}
+
+.font-scale-small {
+  --lyrics-size: 0.875rem;
+  --lyrics-line-height: 1.5;
+}
+
+.font-scale-medium {
+  --lyrics-size: 1rem;
+  --lyrics-line-height: 1.6;
+}
+
+.font-scale-large {
+  --lyrics-size: 1.125rem;
+  --lyrics-line-height: 1.7;
+}
+
+.font-scale-xlarge {
+  --lyrics-size: 1.25rem;
+  --lyrics-line-height: 1.8;
+}
+
+.font-scale-xxlarge {
+  --lyrics-size: 1.5rem;
+  --lyrics-line-height: 1.9;
+}
+
+.font-scale-xxxlarge {
+  --lyrics-size: 1.75rem;
+  --lyrics-line-height: 2;
+}
+
+.lyrics-text {
+  font-size: var(--lyrics-size, 1rem);
+  line-height: var(--lyrics-line-height, 1.6);
+}
+
+/* High contrast mode - heavy borders for interactive elements */
+.high-contrast .song-item-card {
+  border-width: 2px;
+}
+
+.high-contrast button {
+  border: 2px solid hsl(0 0% 100%);
+}
+
+.high-contrast .refrain-block {
+  border-left-width: 4px;
+  border-color: hsl(0 0% 100%);
+}

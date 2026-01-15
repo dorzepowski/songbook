@@ -1,0 +1,39 @@
+#t Dzisiaj w Betlejem
+#k Kolędy, Boże Narodzenie
+#z
+#g G          D7
+#w Dzisiaj w Betlejem,
+#g G
+#w dzisiaj w Betlejem,
+#g C          G
+#w Wesoła nowina,
+#g C           G
+#w że Panna czysta,
+#g C              D7
+#w że Panna czysta.
+#w Porodziła Syna.
+
+#g G          D7
+#r Chrystus się rodzi,
+#r nas oswobodzi,
+#r anieli grają,
+#r króle witają,
+#g G          C
+#r Pasterze śpiewają,
+#r bydlęta klękają,
+#r cuda, cuda ogłaszają.
+
+#z
+#g G          D7
+#w Maryja panna,
+#g G
+#w Maryja panna,
+#g C          G
+#w Dzieciątko piastuje,
+#g C           G
+#w I Józef święty,
+#g C              D7
+#w i Józef święty,
+#w ono pielęgnuje.
+
+

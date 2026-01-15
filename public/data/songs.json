@@ -1,0 +1,516 @@
+[
+  {
+    "id": 1,
+    "title": "Cicha noc",
+    "categories": ["Kolędy", "Adwent"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Cicha noc, święta noc,", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "D7" }] },
+          { "text": "Pokój niesie ludziom wszem.", "chords": [{ "position": 0, "chord": "G" }] },
+          { "text": "A u żłóbka Matka święta", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }] },
+          { "text": "Czuwa sama, uśmiechnięta,", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }] },
+          { "text": "Śpi Dzieciątko w żłóbku.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 10, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "verse",
+        "number": 2,
+        "lines": [
+          { "text": "Cicha noc, święta noc,", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "D7" }] },
+          { "text": "Pastuszkowie wśród swych trzód", "chords": [{ "position": 0, "chord": "G" }] },
+          { "text": "Grom anielskich głosów słyszą,", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }] },
+          { "text": "Z niebios zstępujące bliżej,", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }] },
+          { "text": "Chrystus Pan się rodzi!", "chords": [{ "position": 0, "chord": "D7" }, { "position": 10, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Dzisiaj w Betlejem",
+    "categories": ["Kolędy", "Boże Narodzenie"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Dzisiaj w Betlejem, dzisiaj w", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "C" }, { "position": 22, "chord": "G" }] },
+          { "text": "Betlejem", "chords": [{ "position": 0, "chord": "C" }] },
+          { "text": "Wesoła nowi- na,", "chords": [{ "position": 0, "chord": "G" }, { "position": 9, "chord": "D" }, { "position": 14, "chord": "G" }] },
+          { "text": "że Panna czysta, że Panna czysta", "chords": [{ "position": 0, "chord": "G" }, { "position": 5, "chord": "C" }, { "position": 14, "chord": "G" }, { "position": 23, "chord": "G" }, { "position": 28, "chord": "C" }, { "position": 37, "chord": "G" }] },
+          { "text": "Porodziła Sy- na.", "chords": [{ "position": 0, "chord": "C" }, { "position": 11, "chord": "D" }, { "position": 15, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Chrystus się rodzi, nas o-", "chords": [{ "position": 0, "chord": "G" }, { "position": 17, "chord": "D" }, { "position": 21, "chord": "G" }] },
+          { "text": "swobodzi,", "chords": [{ "position": 0, "chord": "C" }] },
+          { "text": "Anieli grają, króle witają,", "chords": [{ "position": 0, "chord": "G" }, { "position": 9, "chord": "C" }, { "position": 17, "chord": "G" }, { "position": 23, "chord": "D" }] },
+          { "text": "Pasterze śpiewają, bydlęta klękają,", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "D" }, { "position": 20, "chord": "G" }, { "position": 29, "chord": "C" }] },
+          { "text": "Cuda, cuda ogła- szają!", "chords": [{ "position": 0, "chord": "G" }, { "position": 6, "chord": "D" }, { "position": 16, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "verse",
+        "number": 2,
+        "lines": [
+          { "text": "I Trzej Królowie od wschodu", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "C" }] },
+          { "text": "przyby- wają,", "chords": [{ "position": 0, "chord": "G" }] },
+          { "text": "I dary Panu oddają.", "chords": [{ "position": 0, "chord": "G" }, { "position": 9, "chord": "D" }, { "position": 14, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Wśród nocnej ciszy",
+    "categories": ["Kolędy", "Adwent", "Uwielbienie"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Wśród nocnej ciszy głos się rozchodzi:", "chords": [{ "position": 0, "chord": "G" }, { "position": 15, "chord": "D7" }, { "position": 25, "chord": "G" }] },
+          { "text": "Wstańcie, pasterze, Bóg się wam rodzi!", "chords": [{ "position": 0, "chord": "C" }, { "position": 11, "chord": "G" }, { "position": 20, "chord": "D7" }, { "position": 28, "chord": "G" }] },
+          { "text": "Czym prędzej się wybierajcie,", "chords": [{ "position": 0, "chord": "G" }, { "position": 15, "chord": "D7" }] },
+          { "text": "Do Betlejem pośpieszajcie", "chords": [{ "position": 0, "chord": "G" }] },
+          { "text": "Przywitać Pana.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 10, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "verse",
+        "number": 2,
+        "lines": [
+          { "text": "Poszli, znaleźli Dzieciątko w żłobie,", "chords": [{ "position": 0, "chord": "G" }, { "position": 15, "chord": "D7" }, { "position": 25, "chord": "G" }] },
+          { "text": "Z wszystkimi znaki danymi sobie.", "chords": [{ "position": 0, "chord": "C" }, { "position": 11, "chord": "G" }, { "position": 20, "chord": "D7" }, { "position": 28, "chord": "G" }] },
+          { "text": "Jako im anioł powiedział,", "chords": [{ "position": 0, "chord": "G" }, { "position": 15, "chord": "D7" }] },
+          { "text": "Tak też każdy z nich się zwiedział,", "chords": [{ "position": 0, "chord": "G" }] },
+          { "text": "Że to Bóg prawy.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 10, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Bóg się rodzi",
+    "categories": ["Kolędy", "Uwielbienie"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Bóg się rodzi, moc truchleje,", "chords": [{ "position": 0, "chord": "D" }, { "position": 12, "chord": "A7" }, { "position": 18, "chord": "D" }] },
+          { "text": "Pan niebiosów obnażony;", "chords": [{ "position": 0, "chord": "D" }, { "position": 13, "chord": "A7" }, { "position": 20, "chord": "D" }] },
+          { "text": "Ogień krzepnie, blask ciemnieje,", "chords": [{ "position": 0, "chord": "G" }, { "position": 8, "chord": "D" }, { "position": 17, "chord": "A7" }, { "position": 24, "chord": "D" }] },
+          { "text": "Ma granice Nieskończony.", "chords": [{ "position": 0, "chord": "G" }, { "position": 8, "chord": "D" }, { "position": 17, "chord": "A7" }, { "position": 24, "chord": "D" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Wzgardzony okryty chwałą,", "chords": [{ "position": 0, "chord": "A7" }, { "position": 15, "chord": "D" }] },
+          { "text": "Śmiertelny Król nad wiekami!", "chords": [{ "position": 0, "chord": "A7" }, { "position": 16, "chord": "D" }] },
+          { "text": "A Słowo Ciałem się stało", "chords": [{ "position": 0, "chord": "G" }, { "position": 8, "chord": "D" }, { "position": 17, "chord": "A7" }] },
+          { "text": "I mieszkało między nami.", "chords": [{ "position": 0, "chord": "D" }, { "position": 8, "chord": "G" }, { "position": 14, "chord": "D" }, { "position": 20, "chord": "A7" }, { "position": 24, "chord": "D" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Pójdźmy wszyscy do stajenki",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Pójdźmy wszyscy do stajenki,", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "D7" }, { "position": 20, "chord": "G" }] },
+          { "text": "Do Jezusa i Panienki!", "chords": [{ "position": 0, "chord": "C" }, { "position": 10, "chord": "G" }, { "position": 16, "chord": "D7" }, { "position": 22, "chord": "G" }] },
+          { "text": "Powitajmy Maleńkiego", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "D7" }] },
+          { "text": "I Maryję, Matkę Jego!", "chords": [{ "position": 0, "chord": "G" }, { "position": 10, "chord": "D7" }, { "position": 16, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Witaj, Jezu ukochany,", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }] },
+          { "text": "Od Patriarchów czekany!", "chords": [{ "position": 0, "chord": "D7" }, { "position": 15, "chord": "G" }] },
+          { "text": "Od Proroków ogłoszony,", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }] },
+          { "text": "Od narodów upragniony!", "chords": [{ "position": 0, "chord": "D7" }, { "position": 15, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Gdy się Chrystus rodzi",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Gdy się Chrystus rodzi", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "C" }] },
+          { "text": "I na świat przychodzi,", "chords": [{ "position": 0, "chord": "G" }, { "position": 10, "chord": "D7" }, { "position": 15, "chord": "G" }] },
+          { "text": "Ciemna noc w jasności", "chords": [{ "position": 0, "chord": "C" }, { "position": 10, "chord": "G" }] },
+          { "text": "Promienistej brodzi.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 14, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Aniołowie się radują,", "chords": [{ "position": 0, "chord": "C" }, { "position": 14, "chord": "G" }] },
+          { "text": "Pod niebiosy wyśpiewują:", "chords": [{ "position": 0, "chord": "D7" }, { "position": 17, "chord": "G" }] },
+          { "text": "Gloria, gloria, gloria!", "chords": [{ "position": 0, "chord": "C" }, { "position": 8, "chord": "G" }, { "position": 15, "chord": "D7" }, { "position": 21, "chord": "G" }] },
+          { "text": "In excelsis Deo!", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "D7" }, { "position": 17, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Lulajże, Jezuniu",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Lulajże, Jezuniu, moja perełko,", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }, { "position": 25, "chord": "G" }] },
+          { "text": "Lulaj, ulubione me pieścidełko.", "chords": [{ "position": 0, "chord": "C" }, { "position": 8, "chord": "G" }, { "position": 20, "chord": "D7" }, { "position": 30, "chord": "G" }] },
+          { "text": "Lulajże, Jezuniu, lulajże, lulaj!", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }] },
+          { "text": "A Ty Go, Matulu, w płaczu utulaj.", "chords": [{ "position": 0, "chord": "G" }, { "position": 16, "chord": "D7" }, { "position": 28, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "verse",
+        "number": 2,
+        "lines": [
+          { "text": "Zamknijże znużone płaczem powieczki,", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }, { "position": 25, "chord": "G" }] },
+          { "text": "Utulże zemdlone łkaniem usteczki.", "chords": [{ "position": 0, "chord": "C" }, { "position": 8, "chord": "G" }, { "position": 20, "chord": "D7" }, { "position": 30, "chord": "G" }] },
+          { "text": "Lulajże, Jezuniu, lulajże, lulaj!", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }] },
+          { "text": "A Ty Go, Matulu, w płaczu utulaj.", "chords": [{ "position": 0, "chord": "G" }, { "position": 16, "chord": "D7" }, { "position": 28, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Oj, maluśki, maluśki",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Oj, maluśki, maluśki, maluśki,", "chords": [{ "position": 0, "chord": "G" }, { "position": 14, "chord": "C" }, { "position": 24, "chord": "G" }] },
+          { "text": "Jak ten paluszek, kruchy, nieduży.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 20, "chord": "G" }] },
+          { "text": "Panna Go rodzi i niesie w żłóbek,", "chords": [{ "position": 0, "chord": "G" }, { "position": 14, "chord": "C" }, { "position": 24, "chord": "G" }] },
+          { "text": "Do tego żłóbka płynie aniołek.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 20, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Oj, dana, dana, u szopy od rana", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }] },
+          { "text": "Wszyscy tam witają nam nowonarodzonego Pana.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 28, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Przybieżeli do Betlejem",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Przybieżeli do Betlejem pasterze,", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }, { "position": 28, "chord": "G" }] },
+          { "text": "Grając skocznie Dzieciąteczku na lirze.", "chords": [{ "position": 0, "chord": "C" }, { "position": 10, "chord": "G" }, { "position": 25, "chord": "D7" }, { "position": 35, "chord": "G" }] },
+          { "text": "Chwała na wysokości, chwała na wysokości,", "chords": [{ "position": 0, "chord": "D7" }, { "position": 18, "chord": "G" }] },
+          { "text": "A pokój na ziemi!", "chords": [{ "position": 0, "chord": "D7" }, { "position": 12, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "verse",
+        "number": 2,
+        "lines": [
+          { "text": "Oddali swe ukłony w pokorze", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }, { "position": 28, "chord": "G" }] },
+          { "text": "Tobie, wraz Dziecinie i Twej Matce.", "chords": [{ "position": 0, "chord": "C" }, { "position": 10, "chord": "G" }, { "position": 25, "chord": "D7" }, { "position": 35, "chord": "G" }] },
+          { "text": "Chwała na wysokości, chwała na wysokości,", "chords": [{ "position": 0, "chord": "D7" }, { "position": 18, "chord": "G" }] },
+          { "text": "A pokój na ziemi!", "chords": [{ "position": 0, "chord": "D7" }, { "position": 12, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Do szopy, hej pasterze",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Do szopy, hej pasterze, do szopy,", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "D7" }, { "position": 26, "chord": "G" }] },
+          { "text": "Bo tam się narodził Zbawca ubogi.", "chords": [{ "position": 0, "chord": "C" }, { "position": 15, "chord": "G" }, { "position": 25, "chord": "D7" }, { "position": 32, "chord": "G" }] },
+          { "text": "Niesiemy koszyczki pełne warkoczy,", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }] },
+          { "text": "Aby Dzieciąteczko jadło z ochotą.", "chords": [{ "position": 0, "chord": "G" }, { "position": 20, "chord": "D7" }, { "position": 35, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Kolęda, kolęda, kolędnicy!", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }] },
+          { "text": "Dla Dzieciny słodkie pioseneczki.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 22, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "W żłobie leży",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "W żłobie leży, któż pobieży", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "D" }, { "position": 18, "chord": "G" }] },
+          { "text": "Kolędować Małemu?", "chords": [{ "position": 0, "chord": "C" }, { "position": 10, "chord": "G" }, { "position": 18, "chord": "D7" }] },
+          { "text": "Jezusowi Chrystusowi", "chords": [{ "position": 0, "chord": "G" }, { "position": 10, "chord": "D" }, { "position": 18, "chord": "G" }] },
+          { "text": "Dziś narodzonemu?", "chords": [{ "position": 0, "chord": "C" }, { "position": 8, "chord": "G" }, { "position": 14, "chord": "D7" }, { "position": 20, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Pastuszkowie przybywajcie,", "chords": [{ "position": 0, "chord": "C" }, { "position": 14, "chord": "G" }] },
+          { "text": "Jemu wdzięcznie przygrywajcie,", "chords": [{ "position": 0, "chord": "D7" }, { "position": 18, "chord": "G" }] },
+          { "text": "Jako Panu, Panu naszemu.", "chords": [{ "position": 0, "chord": "C" }, { "position": 10, "chord": "G" }, { "position": 16, "chord": "D7" }, { "position": 24, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Jezus malusieńki",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Jezus malusieńki leży wśród stajenki,", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }, { "position": 28, "chord": "G" }] },
+          { "text": "Płacze z zimna, nie dała Mu Matula sukienki.", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }, { "position": 28, "chord": "D7" }, { "position": 42, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Bo uboga była, nie miała, nie miała,", "chords": [{ "position": 0, "chord": "C" }, { "position": 14, "chord": "G" }, { "position": 28, "chord": "D7" }] },
+          { "text": "Jezusa w pieluszki uwinęła, tuliła.", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }, { "position": 30, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Mędrcy świata, monarchowie",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Mędrcy świata, monarchowie,", "chords": [{ "position": 0, "chord": "D" }, { "position": 14, "chord": "A7" }, { "position": 24, "chord": "D" }] },
+          { "text": "Gdzie śpiesznie dążycie?", "chords": [{ "position": 0, "chord": "G" }, { "position": 10, "chord": "A7" }, { "position": 18, "chord": "D" }] },
+          { "text": "Powiedzcież nam, Trzej Królowie,", "chords": [{ "position": 0, "chord": "D" }, { "position": 14, "chord": "A7" }, { "position": 24, "chord": "D" }] },
+          { "text": "Chcemy też to widzieć.", "chords": [{ "position": 0, "chord": "G" }, { "position": 10, "chord": "A7" }, { "position": 18, "chord": "D" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Bo my z dalekiego kraju", "chords": [{ "position": 0, "chord": "G" }, { "position": 10, "chord": "D" }] },
+          { "text": "Podążamy, kierując się gwiazdą.", "chords": [{ "position": 0, "chord": "A7" }, { "position": 18, "chord": "D" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Tryumfy Króla Niebieskiego",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Tryumfy Króla Niebieskiego", "chords": [{ "position": 0, "chord": "G" }, { "position": 16, "chord": "C" }, { "position": 26, "chord": "G" }] },
+          { "text": "Zstąpiły z nieba wysokiego,", "chords": [{ "position": 0, "chord": "D7" }, { "position": 18, "chord": "G" }] },
+          { "text": "Na niskość ziemską z majestatu", "chords": [{ "position": 0, "chord": "G" }, { "position": 16, "chord": "C" }, { "position": 26, "chord": "G" }] },
+          { "text": "W ciało ubrawszy się z Bożego stanu.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 22, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Witaj, Jezu, nam zjawiony,", "chords": [{ "position": 0, "chord": "C" }, { "position": 14, "chord": "G" }] },
+          { "text": "Witaj, dwakroć narodzony!", "chords": [{ "position": 0, "chord": "D7" }, { "position": 18, "chord": "G" }] },
+          { "text": "Raz z Ojca przed wieki,", "chords": [{ "position": 0, "chord": "C" }, { "position": 14, "chord": "G" }] },
+          { "text": "A teraz z Matki.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 12, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Anioł pasterzom mówił",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Anioł pasterzom mówił:", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "D7" }, { "position": 20, "chord": "G" }] },
+          { "text": "Chrystus wam się narodził", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }, { "position": 20, "chord": "D7" }] },
+          { "text": "W Betlejem, nie bardzo podłem mieście,", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "C" }, { "position": 28, "chord": "G" }] },
+          { "text": "Narodził się w ubóstwie Pan wszego stworzenia.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 18, "chord": "G" }, { "position": 32, "chord": "D7" }, { "position": 42, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "I zaraz z Aniołami poczęli śpiewać,", "chords": [{ "position": 0, "chord": "C" }, { "position": 20, "chord": "G" }] },
+          { "text": "Bogu cześć, ludziom pokój, tak wyśpiewując:", "chords": [{ "position": 0, "chord": "D7" }, { "position": 30, "chord": "G" }] },
+          { "text": "Gloria, gloria, gloria!", "chords": [{ "position": 0, "chord": "C" }, { "position": 8, "chord": "G" }, { "position": 16, "chord": "D7" }, { "position": 22, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "A wczora z wieczora",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "A wczora z wieczora z niebieskiej komory", "chords": [{ "position": 0, "chord": "G" }, { "position": 18, "chord": "D7" }, { "position": 35, "chord": "G" }] },
+          { "text": "Przyniosła nam Panna", "chords": [{ "position": 0, "chord": "C" }, { "position": 14, "chord": "G" }] },
+          { "text": "Chleb żywy z nieba.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 14, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "A my się weselmy, a my się radujmy,", "chords": [{ "position": 0, "chord": "C" }, { "position": 18, "chord": "G" }] },
+          { "text": "Jezusowi cześć oddajmy!", "chords": [{ "position": 0, "chord": "D7" }, { "position": 18, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Hej, w dzień narodzenia",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Hej, w dzień narodzenia Syna jedynego,", "chords": [{ "position": 0, "chord": "D" }, { "position": 20, "chord": "A7" }, { "position": 32, "chord": "D" }] },
+          { "text": "Ojca przedwiecznego, Boga prawdziwego.", "chords": [{ "position": 0, "chord": "G" }, { "position": 16, "chord": "D" }, { "position": 26, "chord": "A7" }, { "position": 36, "chord": "D" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Weseli się wasz dwór,", "chords": [{ "position": 0, "chord": "G" }, { "position": 12, "chord": "D" }] },
+          { "text": "Niech zabrzmi lutni głos,", "chords": [{ "position": 0, "chord": "A7" }, { "position": 14, "chord": "D" }] },
+          { "text": "Śpiewajmy wdzięcznie.", "chords": [{ "position": 0, "chord": "G" }, { "position": 10, "chord": "A7" }, { "position": 16, "chord": "D" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Nie było miejsca dla Ciebie",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Nie było miejsca dla Ciebie", "chords": [{ "position": 0, "chord": "Am" }, { "position": 14, "chord": "E" }, { "position": 22, "chord": "Am" }] },
+          { "text": "W żadnej gospodzie czy dworze.", "chords": [{ "position": 0, "chord": "Dm" }, { "position": 14, "chord": "Am" }, { "position": 24, "chord": "E" }, { "position": 30, "chord": "Am" }] },
+          { "text": "Odrzucon zimą, głodny i bosy,", "chords": [{ "position": 0, "chord": "Am" }, { "position": 16, "chord": "E" }] },
+          { "text": "Kładziesz się w sianie i mrozie.", "chords": [{ "position": 0, "chord": "Am" }, { "position": 14, "chord": "E" }, { "position": 22, "chord": "Am" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Przyjmij mnie, Jezu, do serca Twego,", "chords": [{ "position": 0, "chord": "Dm" }, { "position": 16, "chord": "Am" }] },
+          { "text": "Bom ja najnędzniejszy z gości.", "chords": [{ "position": 0, "chord": "E" }, { "position": 18, "chord": "Am" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Dziecino moja",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Dziecino moja, śliczna jak zorza,", "chords": [{ "position": 0, "chord": "G" }, { "position": 14, "chord": "D7" }, { "position": 26, "chord": "G" }] },
+          { "text": "Ty nie wiesz jeszcze, jak droga podróża", "chords": [{ "position": 0, "chord": "C" }, { "position": 14, "chord": "G" }, { "position": 28, "chord": "D7" }, { "position": 40, "chord": "G" }] },
+          { "text": "Czeka Cię w życiu, Panie.", "chords": [{ "position": 0, "chord": "G" }, { "position": 14, "chord": "D7" }, { "position": 22, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "Laj, laj, laj, lulaj, lulaj,", "chords": [{ "position": 0, "chord": "C" }, { "position": 12, "chord": "G" }] },
+          { "text": "Zaśnij, Dziecinko mała.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 16, "chord": "G" }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Gore gwiazda Jezusowi",
+    "categories": ["Kolędy"],
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lines": [
+          { "text": "Gore gwiazda Jezusowi", "chords": [{ "position": 0, "chord": "G" }, { "position": 14, "chord": "C" }, { "position": 24, "chord": "G" }] },
+          { "text": "Najjaśniejsza z wszystkich innych,", "chords": [{ "position": 0, "chord": "D7" }, { "position": 20, "chord": "G" }] },
+          { "text": "A my za gwiazdą pójdziemy,", "chords": [{ "position": 0, "chord": "G" }, { "position": 14, "chord": "C" }, { "position": 24, "chord": "G" }] },
+          { "text": "Jezusowi pokłon złożymy.", "chords": [{ "position": 0, "chord": "D7" }, { "position": 20, "chord": "G" }] }
+        ]
+      },
+      {
+        "type": "chorus",
+        "lines": [
+          { "text": "A my za gwiazdą, za gwiazdą pójdziemy,", "chords": [{ "position": 0, "chord": "C" }, { "position": 16, "chord": "G" }] },
+          { "text": "Jezusowi cześć oddajmy, hej!", "chords": [{ "position": 0, "chord": "D7" }, { "position": 20, "chord": "G" }] }
+        ]
+      }
+    ]
+  }
+]
